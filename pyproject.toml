@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rsu-vesting-calculator"
+version = "1.0.0"
+description = "Calculate 4-year tech RSU & ESOP vesting schedules (Standard 25%, Amazon 5/15/40/40, Google 38/32/20/10) with stock impact — by ILoveResume"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "ILoveResume", email = "support@iloveresume.tech"}]
+keywords = ["rsu-calculator", "esop-vesting", "tech-equity", "amazon-vesting", "stock-options", "iloveresume"]
+
+[project.urls]
+Homepage = "https://iloveresume.tech/esop-calculator"
+Repository = "https://github.com/CoderUday1/tech-layoffs-tracker-recovery"
+"Live Web Tool" = "https://iloveresume.tech/esop-calculator"
+
+[project.scripts]
+rsu-vesting-calculator = "rsu_vesting_calculator:main"
+
+[tool.setuptools.packages.find]
+include = ["rsu_vesting_calculator*"]
